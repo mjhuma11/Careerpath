@@ -1,5 +1,10 @@
 # Object file
 *.o
+/node_modules
+/public/build
+/public/storage
+/vendor
+.env
 
 # Ada Library Information
 *.ali
